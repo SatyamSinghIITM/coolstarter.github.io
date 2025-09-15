@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Your Name</h1>
+    <p class="tagline">Student • Developer • Designer</p>
+    <button id="modeToggle">🌙 Dark Mode</button>
+  </header>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skill" data-skill="HTML" data-level="90"></div>
+    <div class="skill" data-skill="CSS" data-level="80"></div>
+    <div class="skill" data-skill="JavaScript" data-level="70"></div>
+  </section>
+
+  <!-- Project Gallery -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="filter-btns">
+      <button data-filter="all">All</button>
+      <button data-filter="web">Web</button>
+      <button data-filter="data">Data</button>
+    </div>
+    <div class="gallery">
+      <div class="card" data-category="web">Portfolio Website</div>
+      <div class="card" data-category="data">Data Viz Project</div>
+      <div class="card" data-category="web">React App</div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: youremail@example.com</p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
